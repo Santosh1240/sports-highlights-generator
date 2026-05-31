@@ -1,0 +1,999 @@
+Downloading detection model, please wait. This may take several minutes depending upon your network connection.
+Downloading recognition model, please wait. This may take several minutes depending upon your network connection.
+12:18:05 | scoreboard | INFO | EasyOCR initialized (gpu=False)
+12:18:06 | llm_classifier | WARNING | No LLM_API_KEY set — using keyword fallback only
+12:18:06 | ingestion | INFO | Starting ingestion for video: assets/input/sample2.mp4
+12:18:08 | ingestion | INFO | Pushed frame ts=0.00 path=data/tmp/frames/frame_000001.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=1.00 path=data/tmp/frames/frame_000002.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=2.00 path=data/tmp/frames/frame_000003.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=3.00 path=data/tmp/frames/frame_000004.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=4.00 path=data/tmp/frames/frame_000005.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=5.00 path=data/tmp/frames/frame_000006.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=6.00 path=data/tmp/frames/frame_000007.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=7.00 path=data/tmp/frames/frame_000008.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=8.00 path=data/tmp/frames/frame_000009.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=9.00 path=data/tmp/frames/frame_000010.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=10.00 path=data/tmp/frames/frame_000011.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=11.00 path=data/tmp/frames/frame_000012.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=12.00 path=data/tmp/frames/frame_000013.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=13.00 path=data/tmp/frames/frame_000014.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=14.00 path=data/tmp/frames/frame_000015.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=15.00 path=data/tmp/frames/frame_000016.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=16.00 path=data/tmp/frames/frame_000017.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=17.00 path=data/tmp/frames/frame_000018.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=18.00 path=data/tmp/frames/frame_000019.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=19.00 path=data/tmp/frames/frame_000020.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=20.00 path=data/tmp/frames/frame_000021.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=21.00 path=data/tmp/frames/frame_000022.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=22.00 path=data/tmp/frames/frame_000023.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=23.00 path=data/tmp/frames/frame_000024.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=24.00 path=data/tmp/frames/frame_000025.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=25.00 path=data/tmp/frames/frame_000026.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=26.00 path=data/tmp/frames/frame_000027.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=27.00 path=data/tmp/frames/frame_000028.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=28.00 path=data/tmp/frames/frame_000029.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=29.00 path=data/tmp/frames/frame_000030.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=30.00 path=data/tmp/frames/frame_000031.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=31.00 path=data/tmp/frames/frame_000032.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=32.00 path=data/tmp/frames/frame_000033.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=33.00 path=data/tmp/frames/frame_000034.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=34.00 path=data/tmp/frames/frame_000035.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=35.00 path=data/tmp/frames/frame_000036.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=36.00 path=data/tmp/frames/frame_000037.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=37.00 path=data/tmp/frames/frame_000038.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=38.00 path=data/tmp/frames/frame_000039.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=39.00 path=data/tmp/frames/frame_000040.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=40.00 path=data/tmp/frames/frame_000041.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=41.00 path=data/tmp/frames/frame_000042.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=42.00 path=data/tmp/frames/frame_000043.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=43.00 path=data/tmp/frames/frame_000044.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=44.00 path=data/tmp/frames/frame_000045.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=45.00 path=data/tmp/frames/frame_000046.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=46.00 path=data/tmp/frames/frame_000047.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=47.00 path=data/tmp/frames/frame_000048.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=48.00 path=data/tmp/frames/frame_000049.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=49.00 path=data/tmp/frames/frame_000050.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=50.00 path=data/tmp/frames/frame_000051.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=51.00 path=data/tmp/frames/frame_000052.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=52.00 path=data/tmp/frames/frame_000053.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=53.00 path=data/tmp/frames/frame_000054.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=54.00 path=data/tmp/frames/frame_000055.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=55.00 path=data/tmp/frames/frame_000056.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=56.00 path=data/tmp/frames/frame_000057.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=57.00 path=data/tmp/frames/frame_000058.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=58.00 path=data/tmp/frames/frame_000059.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=59.00 path=data/tmp/frames/frame_000060.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=60.00 path=data/tmp/frames/frame_000061.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=61.00 path=data/tmp/frames/frame_000062.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=62.00 path=data/tmp/frames/frame_000063.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=63.00 path=data/tmp/frames/frame_000064.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=64.00 path=data/tmp/frames/frame_000065.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=65.00 path=data/tmp/frames/frame_000066.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=66.00 path=data/tmp/frames/frame_000067.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=67.00 path=data/tmp/frames/frame_000068.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=68.00 path=data/tmp/frames/frame_000069.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=69.00 path=data/tmp/frames/frame_000070.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=70.00 path=data/tmp/frames/frame_000071.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=71.00 path=data/tmp/frames/frame_000072.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=72.00 path=data/tmp/frames/frame_000073.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=73.00 path=data/tmp/frames/frame_000074.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=74.00 path=data/tmp/frames/frame_000075.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=75.00 path=data/tmp/frames/frame_000076.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=76.00 path=data/tmp/frames/frame_000077.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=77.00 path=data/tmp/frames/frame_000078.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=78.00 path=data/tmp/frames/frame_000079.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=79.00 path=data/tmp/frames/frame_000080.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=80.00 path=data/tmp/frames/frame_000081.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=81.00 path=data/tmp/frames/frame_000082.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=82.00 path=data/tmp/frames/frame_000083.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=83.00 path=data/tmp/frames/frame_000084.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=84.00 path=data/tmp/frames/frame_000085.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=85.00 path=data/tmp/frames/frame_000086.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=86.00 path=data/tmp/frames/frame_000087.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=87.00 path=data/tmp/frames/frame_000088.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=88.00 path=data/tmp/frames/frame_000089.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=89.00 path=data/tmp/frames/frame_000090.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=90.00 path=data/tmp/frames/frame_000091.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=91.00 path=data/tmp/frames/frame_000092.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=92.00 path=data/tmp/frames/frame_000093.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=93.00 path=data/tmp/frames/frame_000094.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=94.00 path=data/tmp/frames/frame_000095.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=95.00 path=data/tmp/frames/frame_000096.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=96.00 path=data/tmp/frames/frame_000097.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=97.00 path=data/tmp/frames/frame_000098.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=98.00 path=data/tmp/frames/frame_000099.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=99.00 path=data/tmp/frames/frame_000100.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=100.00 path=data/tmp/frames/frame_000101.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=101.00 path=data/tmp/frames/frame_000102.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=102.00 path=data/tmp/frames/frame_000103.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=103.00 path=data/tmp/frames/frame_000104.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=104.00 path=data/tmp/frames/frame_000105.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=105.00 path=data/tmp/frames/frame_000106.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=106.00 path=data/tmp/frames/frame_000107.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=107.00 path=data/tmp/frames/frame_000108.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=108.00 path=data/tmp/frames/frame_000109.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=109.00 path=data/tmp/frames/frame_000110.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=110.00 path=data/tmp/frames/frame_000111.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=111.00 path=data/tmp/frames/frame_000112.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=112.00 path=data/tmp/frames/frame_000113.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=113.00 path=data/tmp/frames/frame_000114.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=114.00 path=data/tmp/frames/frame_000115.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=115.00 path=data/tmp/frames/frame_000116.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=116.00 path=data/tmp/frames/frame_000117.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=117.00 path=data/tmp/frames/frame_000118.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=118.00 path=data/tmp/frames/frame_000119.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=119.00 path=data/tmp/frames/frame_000120.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=120.00 path=data/tmp/frames/frame_000121.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=121.00 path=data/tmp/frames/frame_000122.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=122.00 path=data/tmp/frames/frame_000123.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=123.00 path=data/tmp/frames/frame_000124.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=124.00 path=data/tmp/frames/frame_000125.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=125.00 path=data/tmp/frames/frame_000126.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=126.00 path=data/tmp/frames/frame_000127.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=127.00 path=data/tmp/frames/frame_000128.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=128.00 path=data/tmp/frames/frame_000129.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=129.00 path=data/tmp/frames/frame_000130.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=130.00 path=data/tmp/frames/frame_000131.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=131.00 path=data/tmp/frames/frame_000132.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=132.00 path=data/tmp/frames/frame_000133.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=133.00 path=data/tmp/frames/frame_000134.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=134.00 path=data/tmp/frames/frame_000135.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=135.00 path=data/tmp/frames/frame_000136.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=136.00 path=data/tmp/frames/frame_000137.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=137.00 path=data/tmp/frames/frame_000138.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=138.00 path=data/tmp/frames/frame_000139.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=139.00 path=data/tmp/frames/frame_000140.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=140.00 path=data/tmp/frames/frame_000141.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=141.00 path=data/tmp/frames/frame_000142.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=142.00 path=data/tmp/frames/frame_000143.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=143.00 path=data/tmp/frames/frame_000144.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=144.00 path=data/tmp/frames/frame_000145.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=145.00 path=data/tmp/frames/frame_000146.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=146.00 path=data/tmp/frames/frame_000147.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=147.00 path=data/tmp/frames/frame_000148.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=148.00 path=data/tmp/frames/frame_000149.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=149.00 path=data/tmp/frames/frame_000150.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=150.00 path=data/tmp/frames/frame_000151.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=151.00 path=data/tmp/frames/frame_000152.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=152.00 path=data/tmp/frames/frame_000153.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=153.00 path=data/tmp/frames/frame_000154.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=154.00 path=data/tmp/frames/frame_000155.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=155.00 path=data/tmp/frames/frame_000156.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=156.00 path=data/tmp/frames/frame_000157.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=157.00 path=data/tmp/frames/frame_000158.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=158.00 path=data/tmp/frames/frame_000159.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=159.00 path=data/tmp/frames/frame_000160.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=160.00 path=data/tmp/frames/frame_000161.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=161.00 path=data/tmp/frames/frame_000162.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=162.00 path=data/tmp/frames/frame_000163.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=163.00 path=data/tmp/frames/frame_000164.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=164.00 path=data/tmp/frames/frame_000165.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=165.00 path=data/tmp/frames/frame_000166.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=166.00 path=data/tmp/frames/frame_000167.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=167.00 path=data/tmp/frames/frame_000168.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=168.00 path=data/tmp/frames/frame_000169.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=169.00 path=data/tmp/frames/frame_000170.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=170.00 path=data/tmp/frames/frame_000171.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=171.00 path=data/tmp/frames/frame_000172.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=172.00 path=data/tmp/frames/frame_000173.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=173.00 path=data/tmp/frames/frame_000174.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=174.00 path=data/tmp/frames/frame_000175.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=175.00 path=data/tmp/frames/frame_000176.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=176.00 path=data/tmp/frames/frame_000177.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=177.00 path=data/tmp/frames/frame_000178.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=178.00 path=data/tmp/frames/frame_000179.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=179.00 path=data/tmp/frames/frame_000180.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=180.00 path=data/tmp/frames/frame_000181.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=181.00 path=data/tmp/frames/frame_000182.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=182.00 path=data/tmp/frames/frame_000183.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=183.00 path=data/tmp/frames/frame_000184.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=184.00 path=data/tmp/frames/frame_000185.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=185.00 path=data/tmp/frames/frame_000186.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=186.00 path=data/tmp/frames/frame_000187.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=187.00 path=data/tmp/frames/frame_000188.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=188.00 path=data/tmp/frames/frame_000189.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=189.00 path=data/tmp/frames/frame_000190.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=190.00 path=data/tmp/frames/frame_000191.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=191.00 path=data/tmp/frames/frame_000192.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=192.00 path=data/tmp/frames/frame_000193.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=193.00 path=data/tmp/frames/frame_000194.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=194.00 path=data/tmp/frames/frame_000195.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=195.00 path=data/tmp/frames/frame_000196.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=196.00 path=data/tmp/frames/frame_000197.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=197.00 path=data/tmp/frames/frame_000198.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=198.00 path=data/tmp/frames/frame_000199.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=199.00 path=data/tmp/frames/frame_000200.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=200.00 path=data/tmp/frames/frame_000201.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=201.00 path=data/tmp/frames/frame_000202.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=202.00 path=data/tmp/frames/frame_000203.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=203.00 path=data/tmp/frames/frame_000204.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=204.00 path=data/tmp/frames/frame_000205.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=205.00 path=data/tmp/frames/frame_000206.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=206.00 path=data/tmp/frames/frame_000207.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=207.00 path=data/tmp/frames/frame_000208.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=208.00 path=data/tmp/frames/frame_000209.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=209.00 path=data/tmp/frames/frame_000210.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=210.00 path=data/tmp/frames/frame_000211.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=211.00 path=data/tmp/frames/frame_000212.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=212.00 path=data/tmp/frames/frame_000213.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=213.00 path=data/tmp/frames/frame_000214.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=214.00 path=data/tmp/frames/frame_000215.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=215.00 path=data/tmp/frames/frame_000216.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=216.00 path=data/tmp/frames/frame_000217.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=217.00 path=data/tmp/frames/frame_000218.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=218.00 path=data/tmp/frames/frame_000219.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=219.00 path=data/tmp/frames/frame_000220.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=220.00 path=data/tmp/frames/frame_000221.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=221.00 path=data/tmp/frames/frame_000222.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=222.00 path=data/tmp/frames/frame_000223.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=223.00 path=data/tmp/frames/frame_000224.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=224.00 path=data/tmp/frames/frame_000225.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=225.00 path=data/tmp/frames/frame_000226.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=226.00 path=data/tmp/frames/frame_000227.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=227.00 path=data/tmp/frames/frame_000228.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=228.00 path=data/tmp/frames/frame_000229.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=229.00 path=data/tmp/frames/frame_000230.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=230.00 path=data/tmp/frames/frame_000231.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=231.00 path=data/tmp/frames/frame_000232.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=232.00 path=data/tmp/frames/frame_000233.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=233.00 path=data/tmp/frames/frame_000234.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=234.00 path=data/tmp/frames/frame_000235.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=235.00 path=data/tmp/frames/frame_000236.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=236.00 path=data/tmp/frames/frame_000237.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=237.00 path=data/tmp/frames/frame_000238.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=238.00 path=data/tmp/frames/frame_000239.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=239.00 path=data/tmp/frames/frame_000240.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=240.00 path=data/tmp/frames/frame_000241.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=241.00 path=data/tmp/frames/frame_000242.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=242.00 path=data/tmp/frames/frame_000243.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=243.00 path=data/tmp/frames/frame_000244.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=244.00 path=data/tmp/frames/frame_000245.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=245.00 path=data/tmp/frames/frame_000246.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=246.00 path=data/tmp/frames/frame_000247.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=247.00 path=data/tmp/frames/frame_000248.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=248.00 path=data/tmp/frames/frame_000249.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=249.00 path=data/tmp/frames/frame_000250.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=250.00 path=data/tmp/frames/frame_000251.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=251.00 path=data/tmp/frames/frame_000252.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=252.00 path=data/tmp/frames/frame_000253.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=253.00 path=data/tmp/frames/frame_000254.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=254.00 path=data/tmp/frames/frame_000255.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=255.00 path=data/tmp/frames/frame_000256.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=256.00 path=data/tmp/frames/frame_000257.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=257.00 path=data/tmp/frames/frame_000258.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=258.00 path=data/tmp/frames/frame_000259.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=259.00 path=data/tmp/frames/frame_000260.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=260.00 path=data/tmp/frames/frame_000261.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=261.00 path=data/tmp/frames/frame_000262.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=262.00 path=data/tmp/frames/frame_000263.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=263.00 path=data/tmp/frames/frame_000264.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=264.00 path=data/tmp/frames/frame_000265.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=265.00 path=data/tmp/frames/frame_000266.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=266.00 path=data/tmp/frames/frame_000267.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=267.00 path=data/tmp/frames/frame_000268.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=268.00 path=data/tmp/frames/frame_000269.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=269.00 path=data/tmp/frames/frame_000270.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=270.00 path=data/tmp/frames/frame_000271.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=271.00 path=data/tmp/frames/frame_000272.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=272.00 path=data/tmp/frames/frame_000273.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=273.00 path=data/tmp/frames/frame_000274.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=274.00 path=data/tmp/frames/frame_000275.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=275.00 path=data/tmp/frames/frame_000276.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=276.00 path=data/tmp/frames/frame_000277.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=277.00 path=data/tmp/frames/frame_000278.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=278.00 path=data/tmp/frames/frame_000279.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=279.00 path=data/tmp/frames/frame_000280.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=280.00 path=data/tmp/frames/frame_000281.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=281.00 path=data/tmp/frames/frame_000282.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=282.00 path=data/tmp/frames/frame_000283.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=283.00 path=data/tmp/frames/frame_000284.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=284.00 path=data/tmp/frames/frame_000285.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=285.00 path=data/tmp/frames/frame_000286.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=286.00 path=data/tmp/frames/frame_000287.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=287.00 path=data/tmp/frames/frame_000288.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=288.00 path=data/tmp/frames/frame_000289.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=289.00 path=data/tmp/frames/frame_000290.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=290.00 path=data/tmp/frames/frame_000291.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=291.00 path=data/tmp/frames/frame_000292.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=292.00 path=data/tmp/frames/frame_000293.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=293.00 path=data/tmp/frames/frame_000294.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=294.00 path=data/tmp/frames/frame_000295.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=295.00 path=data/tmp/frames/frame_000296.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=296.00 path=data/tmp/frames/frame_000297.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=297.00 path=data/tmp/frames/frame_000298.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=298.00 path=data/tmp/frames/frame_000299.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=299.00 path=data/tmp/frames/frame_000300.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=300.00 path=data/tmp/frames/frame_000301.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=301.00 path=data/tmp/frames/frame_000302.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=302.00 path=data/tmp/frames/frame_000303.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=303.00 path=data/tmp/frames/frame_000304.jpg
+12:18:08 | ingestion | INFO | Pushed frame ts=304.00 path=data/tmp/frames/frame_000305.jpg
+12:18:08 | ingestion | INFO | Pushed audio ts=0.00 path=data/tmp/audio/chunk_000000.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=3.00 path=data/tmp/audio/chunk_000001.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=6.00 path=data/tmp/audio/chunk_000002.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=9.00 path=data/tmp/audio/chunk_000003.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=12.00 path=data/tmp/audio/chunk_000004.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=15.00 path=data/tmp/audio/chunk_000005.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=18.00 path=data/tmp/audio/chunk_000006.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=21.00 path=data/tmp/audio/chunk_000007.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=24.00 path=data/tmp/audio/chunk_000008.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=27.00 path=data/tmp/audio/chunk_000009.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=30.00 path=data/tmp/audio/chunk_000010.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=33.00 path=data/tmp/audio/chunk_000011.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=36.00 path=data/tmp/audio/chunk_000012.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=39.00 path=data/tmp/audio/chunk_000013.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=42.00 path=data/tmp/audio/chunk_000014.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=45.00 path=data/tmp/audio/chunk_000015.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=48.00 path=data/tmp/audio/chunk_000016.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=51.00 path=data/tmp/audio/chunk_000017.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=54.00 path=data/tmp/audio/chunk_000018.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=57.00 path=data/tmp/audio/chunk_000019.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=60.00 path=data/tmp/audio/chunk_000020.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=63.00 path=data/tmp/audio/chunk_000021.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=66.00 path=data/tmp/audio/chunk_000022.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=69.00 path=data/tmp/audio/chunk_000023.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=72.00 path=data/tmp/audio/chunk_000024.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=75.00 path=data/tmp/audio/chunk_000025.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=78.00 path=data/tmp/audio/chunk_000026.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=81.00 path=data/tmp/audio/chunk_000027.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=84.00 path=data/tmp/audio/chunk_000028.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=87.00 path=data/tmp/audio/chunk_000029.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=90.00 path=data/tmp/audio/chunk_000030.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=93.00 path=data/tmp/audio/chunk_000031.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=96.00 path=data/tmp/audio/chunk_000032.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=99.00 path=data/tmp/audio/chunk_000033.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=102.00 path=data/tmp/audio/chunk_000034.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=105.00 path=data/tmp/audio/chunk_000035.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=108.00 path=data/tmp/audio/chunk_000036.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=111.00 path=data/tmp/audio/chunk_000037.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=114.00 path=data/tmp/audio/chunk_000038.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=117.00 path=data/tmp/audio/chunk_000039.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=120.00 path=data/tmp/audio/chunk_000040.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=123.00 path=data/tmp/audio/chunk_000041.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=126.00 path=data/tmp/audio/chunk_000042.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=129.00 path=data/tmp/audio/chunk_000043.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=132.00 path=data/tmp/audio/chunk_000044.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=135.00 path=data/tmp/audio/chunk_000045.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=138.00 path=data/tmp/audio/chunk_000046.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=141.00 path=data/tmp/audio/chunk_000047.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=144.00 path=data/tmp/audio/chunk_000048.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=147.00 path=data/tmp/audio/chunk_000049.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=150.00 path=data/tmp/audio/chunk_000050.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=153.00 path=data/tmp/audio/chunk_000051.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=156.00 path=data/tmp/audio/chunk_000052.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=159.00 path=data/tmp/audio/chunk_000053.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=162.00 path=data/tmp/audio/chunk_000054.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=165.00 path=data/tmp/audio/chunk_000055.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=168.00 path=data/tmp/audio/chunk_000056.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=171.00 path=data/tmp/audio/chunk_000057.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=174.00 path=data/tmp/audio/chunk_000058.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=177.00 path=data/tmp/audio/chunk_000059.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=180.00 path=data/tmp/audio/chunk_000060.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=183.00 path=data/tmp/audio/chunk_000061.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=186.00 path=data/tmp/audio/chunk_000062.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=189.00 path=data/tmp/audio/chunk_000063.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=192.00 path=data/tmp/audio/chunk_000064.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=195.00 path=data/tmp/audio/chunk_000065.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=198.00 path=data/tmp/audio/chunk_000066.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=201.00 path=data/tmp/audio/chunk_000067.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=204.00 path=data/tmp/audio/chunk_000068.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=207.00 path=data/tmp/audio/chunk_000069.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=210.00 path=data/tmp/audio/chunk_000070.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=213.00 path=data/tmp/audio/chunk_000071.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=216.00 path=data/tmp/audio/chunk_000072.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=219.00 path=data/tmp/audio/chunk_000073.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=222.00 path=data/tmp/audio/chunk_000074.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=225.00 path=data/tmp/audio/chunk_000075.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=228.00 path=data/tmp/audio/chunk_000076.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=231.00 path=data/tmp/audio/chunk_000077.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=234.00 path=data/tmp/audio/chunk_000078.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=237.00 path=data/tmp/audio/chunk_000079.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=240.00 path=data/tmp/audio/chunk_000080.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=243.00 path=data/tmp/audio/chunk_000081.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=246.00 path=data/tmp/audio/chunk_000082.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=249.00 path=data/tmp/audio/chunk_000083.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=252.00 path=data/tmp/audio/chunk_000084.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=255.00 path=data/tmp/audio/chunk_000085.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=258.00 path=data/tmp/audio/chunk_000086.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=261.00 path=data/tmp/audio/chunk_000087.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=264.00 path=data/tmp/audio/chunk_000088.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=267.00 path=data/tmp/audio/chunk_000089.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=270.00 path=data/tmp/audio/chunk_000090.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=273.00 path=data/tmp/audio/chunk_000091.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=276.00 path=data/tmp/audio/chunk_000092.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=279.00 path=data/tmp/audio/chunk_000093.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=282.00 path=data/tmp/audio/chunk_000094.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=285.00 path=data/tmp/audio/chunk_000095.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=288.00 path=data/tmp/audio/chunk_000096.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=291.00 path=data/tmp/audio/chunk_000097.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=294.00 path=data/tmp/audio/chunk_000098.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=297.00 path=data/tmp/audio/chunk_000099.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=300.00 path=data/tmp/audio/chunk_000100.wav
+12:18:08 | ingestion | INFO | Pushed audio ts=303.00 path=data/tmp/audio/chunk_000101.wav
+12:18:08 | ingestion | INFO | Ingestion finished
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/torch/utils/data/dataloader.py:752: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+  super().__init__(loader)
+12:18:09 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 score=(2, 0)
+12:18:09 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 420 score=(2, 0)
+12:18:09 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 1 41/26 score=(2, 0)
+12:18:09 | scoreboard | INFO | Score found in region=user_config variant=clahe text=136 2-0 -20 score=(2, 0)
+12:18:09 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 2-0 42 score=(2, 0)
+12:18:09 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 2-0 422 score=(2, 0)
+12:18:10 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 32 score=(2, 0)
+12:18:10 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 9 1/2 score=(2, 0)
+12:18:10 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 42 score=(2, 0)
+12:18:10 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 2-0 172 score=(2, 0)
+12:18:10 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 1//20 score=(2, 0)
+12:18:10 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 72 score=(2, 0)
+12:18:11 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 1/22 score=(2, 0)
+12:18:11 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 727 score=(2, 0)
+12:18:11 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 77 score=(2, 0)
+12:18:11 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 1/2 score=(2, 0)
+12:18:11 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 1/2 score=(2, 0)
+12:18:11 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 22 score=(2, 0)
+12:18:11 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 22 score=(2, 0)
+12:18:12 | scoreboard | INFO | Score found in region=user_config variant=clahe text=86 2-0 /27 score=(2, 0)
+12:18:12 | scoreboard | INFO | Score found in region=user_config variant=clahe text=86 2-0 /27 score=(2, 0)
+12:18:12 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 727 score=(2, 0)
+12:18:12 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 727 score=(2, 0)
+12:18:12 | scoreboard | INFO | Score found in region=user_config variant=clahe text=86 2-0 6 422 score=(2, 0)
+12:18:12 | scoreboard | INFO | Score found in region=user_config variant=clahe text=86 2-0 327 score=(2, 0)
+12:18:13 | scoreboard | INFO | Score found in region=user_config variant=clahe text=06 2-0 score=(2, 0)
+12:18:13 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 2-0 2 12 score=(2, 0)
+12:18:13 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 22 score=(2, 0)
+12:18:13 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 2-0 32 score=(2, 0)
+12:18:13 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 32 score=(2, 0)
+12:18:13 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 2-0 91/20 score=(2, 0)
+12:18:14 | scoreboard | INFO | Score found in region=user_config variant=clahe text=116 2-0 420 score=(2, 0)
+12:18:14 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 2-0 620 score=(2, 0)
+12:18:14 | scoreboard | INFO | Score found in region=user_config variant=clahe text=86 2-0 -22 score=(2, 0)
+12:18:14 | scoreboard | INFO | Score found in region=user_config variant=clahe text=136 2-0 427 score=(2, 0)
+12:18:14 | scoreboard | INFO | Score found in region=user_config variant=clahe text=56 2-0 -27 score=(2, 0)
+12:18:14 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 score=(2, 0)
+12:18:14 | scoreboard | INFO | Score found in region=user_config variant=clahe text=23 136 6-0 score=(6, 0)
+12:18:15 | scoreboard | INFO | Score found in region=user_config variant=clahe text=23 136 6-0 score=(6, 0)
+12:18:15 | scoreboard | INFO | Detected scoreboard event: DetectedEvent(event_type=<EventType.FOUR: 'FOUR'>, confidence=0.95, timestamp=38.0, source='scoreboard', meta={'run_delta': 4})
+12:18:15 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 6-0 score=(6, 0)
+12:18:15 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 6-0 score=(6, 0)
+12:18:15 | scoreboard | INFO | Score found in region=user_config variant=clahe text=116 6-0 score=(6, 0)
+12:18:15 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 6-0 9 /20 score=(6, 0)
+12:20:46 | scoreboard | INFO | Score found in region=bottom_center variant=morph_clahe text=008-5 301 score=(8, 5)
+12:20:47 | scoreboard | INFO | Score found in region=bottom_center variant=adaptive_thresh text=87-3 3- score=(87, 3)
+12:21:35 | scoreboard | INFO | Score found in region=bottom_center variant=otsu text=20 70331 8-4 30 score=(8, 4)
+12:21:35 | scoreboard | INFO | Score found in region=bottom_center variant=clahe text=720 7055236 1/26 84-040 score=(84, 4)
+12:21:36 | scoreboard | INFO | Score found in region=bottom_center variant=otsu text=20 7033-6 8-4 307 score=(33, 6)
+12:21:37 | scoreboard | INFO | Score found in region=bottom_center variant=adaptive_thresh text=453-636 2761 8-8//40/ 87- score=(8, 8)
+12:21:38 | scoreboard | INFO | Score found in region=bottom_center variant=otsu_inv text=20 703-516 892 8-4 score=(8, 4)
+12:21:39 | scoreboard | INFO | Score found in region=bottom_center variant=otsu text=30 7033-0 84-4 807 score=(33, 0)
+12:21:41 | scoreboard | INFO | Score found in region=bottom_center variant=morph_clahe text=0500 6 2062 8-4 305- score=(8, 4)
+12:21:42 | scoreboard | INFO | Score found in region=bottom_center variant=adaptive_thresh text=45536 1092/6 8/8/40- score=(92, 6)
+12:21:42 | scoreboard | INFO | Score found in region=bottom_center variant=adaptive_thresh text=020 -735216 8072/6 882-401 score=(72, 6)
+12:21:43 | scoreboard | INFO | Score found in region=bottom_center variant=otsu text=20 7033- 8/4 87 score=(33, 8)
+12:21:45 | scoreboard | INFO | Score found in region=bottom_center variant=morph_clahe text=8/2 84-41 score=(8, 2)
+12:21:46 | scoreboard | INFO | Score found in region=bottom_center variant=otsu text=20 7053-7 8-/ 807 score=(53, 7)
+12:21:47 | scoreboard | INFO | Score found in region=bottom_center variant=otsu text=20 7033-1 844 87 score=(33, 1)
+12:21:49 | scoreboard | INFO | Score found in region=bottom_center variant=otsu_inv text=6 20 033-8 844 809 score=(33, 8)
+12:21:49 | scoreboard | INFO | Score found in region=bottom_center variant=adaptive_thresh text=520 --306 202 81/9/403 35- score=(81, 9)
+12:21:50 | scoreboard | INFO | Score found in region=bottom_center variant=adaptive_thresh text=4203 533116 2062 8/8//402 38- score=(8, 8)
+12:21:51 | scoreboard | INFO | Score found in region=bottom_center variant=adaptive_thresh text=420 31037-16 206 8-/40- 3- score=(40, 3)
+12:21:52 | scoreboard | INFO | Score found in region=bottom_center variant=otsu_inv text=20 905556 2162 8- 1 8 score=(8, 1)
+12:21:53 | scoreboard | INFO | Score found in region=bottom_center variant=adaptive_thresh text=414 020 30315 276 8-8/-40 3- score=(8, 8)
+12:21:53 | scoreboard | INFO | Score found in region=bottom_center variant=adaptive_thresh text=120 -055-136 2061 882-40 37 score=(120, 5)
+12:21:55 | scoreboard | INFO | Score found in region=bottom_center variant=otsu_inv text=30 703367 80/2 80/4 score=(80, 2)
+12:21:56 | scoreboard | INFO | Score found in region=bottom_center variant=adaptive_thresh text=703306- 30/2/5 802-46- score=(2, 5)
+12:21:56 | scoreboard | INFO | Score found in region=bottom_center variant=adaptive_thresh text=10- 825 8-2-46- score=(8, 2)
+12:21:57 | scoreboard | INFO | Score found in region=bottom_center variant=adaptive_thresh text=420 733106 2065 8-2-42 87- score=(8, 2)
+12:21:57 | scoreboard | INFO | Ignored noisy scoreboard wicket delta=2 at ts=86.00
+12:21:59 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 6-0 412/25 score=(6, 0)
+12:21:59 | scoreboard | INFO | Score found in region=user_config variant=clahe text=86 6-0 score=(6, 0)
+12:21:59 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 6-0 42425 score=(6, 0)
+12:21:59 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 6-0 4242 score=(6, 0)
+12:22:00 | scoreboard | INFO | Score found in region=user_config variant=clahe text=216 6-0 score=(6, 0)
+12:22:00 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 6-0 42/2 score=(6, 0)
+12:22:00 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 6-0 42/2 score=(6, 0)
+12:28:05 | scoreboard | INFO | Score found in region=user_config variant=clahe text=56 6-0 1 712/2 score=(6, 0)
+12:28:05 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 6-0 12721 score=(6, 0)
+12:28:05 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 6-0 12442 score=(6, 0)
+12:28:06 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 6-0 2 4124125 score=(6, 0)
+12:28:06 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 6-0 1 424/25 score=(6, 0)
+12:28:06 | scoreboard | INFO | Score found in region=user_config variant=clahe text=116 6-0  92/25 score=(6, 0)
+12:28:07 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 6-0 8 41242 score=(6, 0)
+12:28:07 | scoreboard | INFO | Score found in region=user_config variant=clahe text=116 6-0 1 71242 score=(6, 0)
+12:28:08 | scoreboard | INFO | Score found in region=user_config variant=clahe text=86 6-0 9 12/2 score=(6, 0)
+12:28:08 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 7-0 9 43/20 score=(7, 0)
+12:28:08 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 7-0 9 713/20 score=(7, 0)
+12:28:09 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 7-0 2 413/2 score=(7, 0)
+12:28:09 | scoreboard | INFO | Score found in region=user_config variant=clahe text=86 7-0 813/2 score=(7, 0)
+12:28:09 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 7-0 2 413/3 score=(7, 0)
+12:28:10 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 7-0 2 413/2 score=(7, 0)
+12:28:10 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 7-0 17132 score=(7, 0)
+12:28:11 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 7-0 2 9342 score=(7, 0)
+12:28:11 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 7-0 8 13/5 score=(7, 0)
+12:31:15 | scoreboard | INFO | Score found in region=bottom_center variant=otsu text=50 1033-1 861 81 score=(33, 1)
+12:31:19 | scoreboard | INFO | Score found in region=bottom_center variant=otsu_inv text=20 7033-10 8/ 8-4 score=(33, 10)
+12:31:22 | scoreboard | INFO | Score found in region=bottom_center variant=otsu_inv text=20 73-6 80/2 8-4 score=(73, 6)
+12:31:25 | scoreboard | INFO | Score found in region=bottom_center variant=otsu text=20 7035-1 8-4 87 score=(35, 1)
+12:31:27 | scoreboard | INFO | Score found in region=bottom_center variant=otsu text=20 7033136 8-4 307 score=(8, 4)
+12:31:31 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 7-0 6 413/2 score=(7, 0)
+12:31:31 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 7-0 213/28 score=(7, 0)
+12:31:32 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 7-0 2413/2 score=(7, 0)
+12:31:32 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 7-0 2 43/2 score=(7, 0)
+12:31:33 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 7-0 713/20 score=(7, 0)
+12:31:33 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 7-0 413/2 score=(7, 0)
+12:31:33 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 7-0 0 413/2 score=(7, 0)
+12:31:34 | scoreboard | INFO | Score found in region=user_config variant=clahe text=136 7-0 2 413/2 score=(7, 0)
+12:31:34 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 7-0 713/21 score=(7, 0)
+12:31:35 | scoreboard | INFO | Score found in region=user_config variant=clahe text=136 7-0 1 13/21 score=(7, 0)
+12:31:35 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 7-0 413 score=(7, 0)
+12:31:36 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 7-0 8 413 3 score=(7, 0)
+12:31:36 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 7-0 8 413/20 score=(7, 0)
+12:31:36 | scoreboard | INFO | Score found in region=user_config variant=clahe text=136 7-0 8 413/20 score=(7, 0)
+12:31:37 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 7-0 9 1372 score=(7, 0)
+12:31:37 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 7-0 43/31 score=(7, 0)
+12:31:38 | scoreboard | INFO | Score found in region=user_config variant=clahe text=96 7-0 13/20 score=(7, 0)
+12:31:38 | scoreboard | INFO | Score found in region=user_config variant=clahe text=56 7-0 13/20 score=(7, 0)
+12:31:38 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 7-0 8 413/20 score=(7, 0)
+12:31:39 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 7-0 413/20 score=(7, 0)
+12:31:39 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 7-0 13/20 score=(7, 0)
+12:31:40 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 7-0 13/20 score=(7, 0)
+12:31:40 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 7-0 13/20 score=(7, 0)
+12:31:40 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 7-0 13/20 score=(7, 0)
+12:31:41 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 8-0 score=(8, 0)
+12:31:41 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 8-0  41412 score=(8, 0)
+12:31:42 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 8-0 score=(8, 0)
+12:31:42 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 8-0 score=(8, 0)
+12:31:42 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 8-0 score=(8, 0)
+12:31:43 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 8-0 score=(8, 0)
+12:31:43 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 8-0 9 score=(8, 0)
+12:31:43 | scoreboard | INFO | Score found in region=user_config variant=clahe text=06 8-0 1142 score=(8, 0)
+12:31:44 | scoreboard | INFO | Score found in region=user_config variant=clahe text=86 8-0 score=(8, 0)
+12:31:44 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 8-0 score=(8, 0)
+12:31:44 | scoreboard | INFO | Score found in region=user_config variant=clahe text=116 8-0 score=(8, 0)
+12:31:45 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 8-0 2 score=(8, 0)
+12:31:45 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 8-0 8 score=(8, 0)
+12:31:45 | scoreboard | INFO | Score found in region=user_config variant=clahe text=96 8-0 score=(8, 0)
+12:31:46 | scoreboard | INFO | Score found in region=user_config variant=clahe text=116 8-0 score=(8, 0)
+12:31:46 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 8-0 score=(8, 0)
+12:31:46 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 8-0 score=(8, 0)
+12:31:47 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 8-0 7 score=(8, 0)
+12:31:47 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 8-0 score=(8, 0)
+12:31:47 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 8-0 score=(8, 0)
+12:31:48 | scoreboard | INFO | Score found in region=user_config variant=clahe text=86 8-0 score=(8, 0)
+12:31:48 | scoreboard | INFO | Score found in region=user_config variant=clahe text=86 8-0 score=(8, 0)
+12:31:48 | scoreboard | INFO | Score found in region=user_config variant=clahe text=86 8-0 score=(8, 0)
+12:31:49 | scoreboard | INFO | Score found in region=user_config variant=clahe text=06 8-0 score=(8, 0)
+12:31:49 | scoreboard | INFO | Score found in region=user_config variant=clahe text=06 8-0 score=(8, 0)
+12:31:49 | scoreboard | INFO | Score found in region=user_config variant=clahe text=86 8-0 score=(8, 0)
+12:31:50 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 8-0 score=(8, 0)
+12:31:50 | scoreboard | INFO | Score found in region=user_config variant=clahe text=06 8-0 score=(8, 0)
+12:31:50 | scoreboard | INFO | Score found in region=user_config variant=clahe text=06 8-0 score=(8, 0)
+12:31:51 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 8-0 score=(8, 0)
+12:31:51 | scoreboard | INFO | Score found in region=user_config variant=clahe text=86 8-0 score=(8, 0)
+12:31:51 | scoreboard | INFO | Score found in region=user_config variant=clahe text=06 8-0 score=(8, 0)
+12:31:52 | scoreboard | INFO | Score found in region=user_config variant=clahe text=256 8-0 score=(8, 0)
+12:31:52 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 8-0 score=(8, 0)
+12:31:53 | scoreboard | INFO | Score found in region=user_config variant=clahe text=06 8-0 score=(8, 0)
+12:31:53 | scoreboard | INFO | Score found in region=user_config variant=clahe text=06 8-0 score=(8, 0)
+12:31:53 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 8-0 14420 score=(8, 0)
+12:31:54 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 8-0 score=(8, 0)
+12:31:54 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 8-0 score=(8, 0)
+12:31:54 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 8-0 score=(8, 0)
+12:31:55 | scoreboard | INFO | Score found in region=user_config variant=clahe text=06 8-0 score=(8, 0)
+12:31:55 | scoreboard | INFO | Score found in region=user_config variant=clahe text=21 8-0 score=(8, 0)
+12:31:55 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 14-0 415 score=(14, 0)
+12:31:56 | scoreboard | INFO | Score found in region=user_config variant=clahe text=216 14-0 415 score=(14, 0)
+12:31:56 | scoreboard | INFO | Detected scoreboard event: DetectedEvent(event_type=<EventType.SIX: 'SIX'>, confidence=0.95, timestamp=215.0, source='scoreboard', meta={'run_delta': 6})
+12:31:57 | scoreboard | INFO | Score found in region=user_config variant=otsu text=01 016 14-0 8 15/2 score=(14, 0)
+12:31:58 | scoreboard | INFO | Score found in region=user_config variant=clahe text=216 14-0 8 15 score=(14, 0)
+12:31:58 | scoreboard | INFO | Score found in region=user_config variant=clahe text=56 14-0 75 score=(14, 0)
+12:31:59 | scoreboard | INFO | Score found in region=user_config variant=otsu text=69 14-0 15828 score=(14, 0)
+12:32:00 | scoreboard | INFO | Score found in region=user_config variant=clahe text=11 14-0 45/21 score=(14, 0)
+12:32:00 | scoreboard | INFO | Score found in region=user_config variant=clahe text=56 14-0 45/21 score=(14, 0)
+12:32:01 | scoreboard | INFO | Score found in region=user_config variant=clahe text=56 14-0 15/21 score=(14, 0)
+12:32:01 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 14-0 15/20 score=(14, 0)
+12:32:01 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 14-0 1 15/21 score=(14, 0)
+12:34:21 | scoreboard | INFO | Score found in region=user_config variant=clahe text=7/5-4/- 9 score=(7, 5)
+12:37:08 | scoreboard | INFO | Score found in region=user_config variant=clahe text=15 14-0 1 1542 score=(14, 0)
+12:37:08 | scoreboard | INFO | Score found in region=user_config variant=clahe text=236 14-0 815/2 score=(14, 0)
+12:37:09 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 14-0 1 415/20 score=(14, 0)
+12:37:09 | scoreboard | INFO | Score found in region=user_config variant=clahe text=236 14-0 8 415/20 score=(14, 0)
+12:37:09 | scoreboard | INFO | Score found in region=user_config variant=clahe text=116 14-0 9 415/28 score=(14, 0)
+12:37:10 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 14-0 9 415/2 score=(14, 0)
+12:37:10 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 14-0 2 15/21 score=(14, 0)
+12:37:11 | scoreboard | INFO | Score found in region=user_config variant=clahe text=216 14-0 15/28 score=(14, 0)
+12:37:11 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 14-0  415/20 score=(14, 0)
+12:37:12 | scoreboard | INFO | Score found in region=user_config variant=clahe text=116 15-0 15/20 score=(15, 0)
+12:37:12 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 15-0 15/25 score=(15, 0)
+12:37:12 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 15-0 9 115/21 score=(15, 0)
+12:37:13 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 15-0 15/21 score=(15, 0)
+12:37:13 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 15-0 9 45/20 score=(15, 0)
+12:37:14 | scoreboard | INFO | Score found in region=user_config variant=clahe text=116 15-0 9 45/25 score=(15, 0)
+12:37:14 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 15-0 9415/2 score=(15, 0)
+12:37:15 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 15-0 1572 score=(15, 0)
+12:37:15 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 15-0 15/21 score=(15, 0)
+12:37:15 | scoreboard | INFO | Score found in region=user_config variant=clahe text=56 15-0 15/21 score=(15, 0)
+12:37:16 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 15-0  1521 score=(15, 0)
+12:37:16 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 15-0 4525 score=(15, 0)
+12:37:17 | scoreboard | INFO | Score found in region=user_config variant=clahe text=06 15-0 2 15/20 score=(15, 0)
+12:37:17 | scoreboard | INFO | Score found in region=user_config variant=clahe text=06 15-0 45/21 score=(15, 0)
+12:37:18 | scoreboard | INFO | Score found in region=user_config variant=clahe text=216 15-0 45720 score=(15, 0)
+12:37:18 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 15-0 15/2 score=(15, 0)
+12:37:19 | scoreboard | INFO | Score found in region=user_config variant=clahe text=15-0 415/2 score=(15, 0)
+12:37:19 | scoreboard | INFO | Score found in region=user_config variant=clahe text=06 15-0 1 15/2 score=(15, 0)
+12:37:20 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 15-0 415/2 score=(15, 0)
+12:37:20 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 15-0 9 415/2 score=(15, 0)
+12:37:21 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 15-0 9 415/2 score=(15, 0)
+12:37:21 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 15-0 15/2 score=(15, 0)
+12:37:21 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 15-0 215/2 score=(15, 0)
+12:37:22 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 15-0 2 15120 score=(15, 0)
+12:37:22 | scoreboard | INFO | Score found in region=user_config variant=clahe text=116 15-0 15/21 score=(15, 0)
+12:37:23 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 15-0 2 45/2 score=(15, 0)
+12:37:23 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 15-0 2 15/2 score=(15, 0)
+12:37:24 | scoreboard | INFO | Score found in region=user_config variant=clahe text=116 15-0 91512 score=(15, 0)
+12:37:24 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 15-0  115/20 score=(15, 0)
+12:37:24 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 15-0 2 115/20 score=(15, 0)
+12:37:25 | scoreboard | INFO | Score found in region=user_config variant=clahe text=256 15-0 415/20 score=(15, 0)
+12:37:25 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 15-0 6 715/25 score=(15, 0)
+12:37:26 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 15-0 2 415/25 score=(15, 0)
+12:37:26 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 15-0 1 415/25 score=(15, 0)
+12:37:26 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 15-0 2 415/2 score=(15, 0)
+12:37:27 | scoreboard | INFO | Score found in region=user_config variant=clahe text=86 15-0 9 415/2 score=(15, 0)
+12:37:27 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 15-0 9 415/2 score=(15, 0)
+12:37:28 | scoreboard | INFO | Score found in region=user_config variant=clahe text=0 56 15-0 2 415/20 score=(15, 0)
+12:37:28 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 15-0 8715/2 score=(15, 0)
+12:37:29 | scoreboard | INFO | Score found in region=user_config variant=clahe text=216 19-0 score=(19, 0)
+12:37:29 | scoreboard | INFO | Score found in region=user_config variant=clahe text=06 19-0 2/6 score=(19, 0)
+12:37:29 | scoreboard | INFO | Detected scoreboard event: DetectedEvent(event_type=<EventType.FOUR: 'FOUR'>, confidence=0.95, timestamp=290.0, source='scoreboard', meta={'run_delta': 4})
+12:37:30 | scoreboard | INFO | Score found in region=user_config variant=clahe text=06 19-0 8 2/6 score=(19, 0)
+12:37:30 | scoreboard | INFO | Score found in region=user_config variant=clahe text=06 19-0 2/6 score=(19, 0)
+12:37:31 | scoreboard | INFO | Score found in region=user_config variant=clahe text=56 19-0 2 2-/6 score=(19, 0)
+12:37:31 | scoreboard | INFO | Score found in region=user_config variant=clahe text=56 19-0 6 2/6 score=(19, 0)
+12:37:32 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 19-0 2/6 score=(19, 0)
+12:37:32 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 19-0 2/26 score=(19, 0)
+12:37:33 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 19-0 score=(19, 0)
+12:37:34 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 19-0 score=(19, 0)
+12:39:49 | scoreboard | INFO | Scoreboard OCR summary: engine=easyocr frames=305 text_hits=265 parsed=235 region=locked=CropRegion(x=0, y=300, w=180, h=60, label='user_config')
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.075 ts=0.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.070 ts=3.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.068 ts=6.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.060 ts=9.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.063 ts=12.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.061 ts=15.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.006 ts=18.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.038 ts=21.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.060 ts=24.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.137 ts=27.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.079 ts=30.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.082 ts=33.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.084 ts=36.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.082 ts=39.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.038 ts=42.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.089 ts=45.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.070 ts=48.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.092 ts=51.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.069 ts=54.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.072 ts=57.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.066 ts=60.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.061 ts=63.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.053 ts=66.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.064 ts=69.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.070 ts=72.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.010 ts=75.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.084 ts=78.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.074 ts=81.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.079 ts=84.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.074 ts=87.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.065 ts=90.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.070 ts=93.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.038 ts=96.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.072 ts=99.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.068 ts=102.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.077 ts=105.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.070 ts=108.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.069 ts=111.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.071 ts=114.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.043 ts=117.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.044 ts=120.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.077 ts=123.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.068 ts=126.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.041 ts=129.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.011 ts=132.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.071 ts=135.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.072 ts=138.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.075 ts=141.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.069 ts=144.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.067 ts=147.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.066 ts=150.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.056 ts=153.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.048 ts=156.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.061 ts=159.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.062 ts=162.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.124 ts=165.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.111 ts=168.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.065 ts=171.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.058 ts=174.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.068 ts=177.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.064 ts=180.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.063 ts=183.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.073 ts=186.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.062 ts=189.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.072 ts=192.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.069 ts=195.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.059 ts=198.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.066 ts=201.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.059 ts=204.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.141 ts=207.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.127 ts=210.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.087 ts=213.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.087 ts=216.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.060 ts=219.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.079 ts=222.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.088 ts=225.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.085 ts=228.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.063 ts=231.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.073 ts=234.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.109 ts=237.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.045 ts=240.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.055 ts=243.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.066 ts=246.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.061 ts=249.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.009 ts=252.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.012 ts=255.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.008 ts=258.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.010 ts=261.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.068 ts=264.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.062 ts=267.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.056 ts=270.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.057 ts=273.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.052 ts=276.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.053 ts=279.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.140 ts=282.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.089 ts=285.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.088 ts=288.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.082 ts=291.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.071 ts=294.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.035 ts=297.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.094 ts=300.00
+12:40:35 | audio_signal | INFO | Detected spike=False intensity=0.020 ts=303.00
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+12:41:07 | audio_commentary | INFO | Classification: event=WICKET conf=0.50 source=keyword_fallback text=and i get out of the chair ok let s head back home how are the lights and the lighting for our frien
+12:41:07 | audio_commentary | INFO | Detected commentary event: DetectedEvent(event_type=<EventType.WICKET: 'WICKET'>, confidence=0.5, timestamp=48.0, source='audio_commentary', meta={'text': 'and i get out of the chair ok let s head back home how are the lights and the lighting for our friends it was just in an inf working out without changing bodies all right hey little guy i m going to get into for mandatory conditions yeah all right and just calm down for now i m going ', 'classifier_source': 'keyword_fallback'}) text=and i get out of the chair ok let s head back home how are the lights and the lighting for our friends it was just in an inf working out without changing bodies all right hey little guy i m going to get into for mandatory conditions yeah all right and just calm down for now i m going 
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+12:41:22 | audio_commentary | INFO | Classification: event=WICKET conf=0.50 source=keyword_fallback text=and you can disappear particularly scourge the wicket 
+12:41:22 | audio_commentary | INFO | Detected commentary event: DetectedEvent(event_type=<EventType.WICKET: 'WICKET'>, confidence=0.5, timestamp=72.0, source='audio_commentary', meta={'text': 'and you can disappear particularly scourge the wicket ', 'classifier_source': 'keyword_fallback'}) text=and you can disappear particularly scourge the wicket 
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+12:42:43 | audio_commentary | INFO | Classification: event=SIX conf=0.80 source=keyword_fallback text=just pumping away over midwake it for six 
+12:42:43 | audio_commentary | INFO | Detected commentary event: DetectedEvent(event_type=<EventType.SIX: 'SIX'>, confidence=0.8, timestamp=210.0, source='audio_commentary', meta={'text': 'just pumping away over midwake it for six ', 'classifier_source': 'keyword_fallback'}) text=just pumping away over midwake it for six 
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+12:42:46 | audio_commentary | INFO | Classification: event=SIX conf=0.80 source=keyword_fallback text=the first six of the day it won t be the last 
+12:42:46 | audio_commentary | INFO | Detected commentary event: DetectedEvent(event_type=<EventType.SIX: 'SIX'>, confidence=0.8, timestamp=216.0, source='audio_commentary', meta={'text': 'the first six of the day it won t be the last ', 'classifier_source': 'keyword_fallback'}) text=the first six of the day it won t be the last 
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+12:42:54 | audio_commentary | INFO | Classification: event=WICKET conf=0.50 source=keyword_fallback text=right out the middle of the bath maddox bolt heavy 
+12:42:54 | audio_commentary | INFO | Detected commentary event: DetectedEvent(event_type=<EventType.WICKET: 'WICKET'>, confidence=0.5, timestamp=225.0, source='audio_commentary', meta={'text': 'right out the middle of the bath maddox bolt heavy ', 'classifier_source': 'keyword_fallback'}) text=right out the middle of the bath maddox bolt heavy 
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+12:42:58 | audio_commentary | INFO | Classification: event=SIX conf=0.80 source=keyword_fallback text=right midwicked won t be the biggest six we ll see today 
+12:42:58 | audio_commentary | INFO | Detected commentary event: DetectedEvent(event_type=<EventType.SIX: 'SIX'>, confidence=0.8, timestamp=234.0, source='audio_commentary', meta={'text': 'right midwicked won t be the biggest six we ll see today ', 'classifier_source': 'keyword_fallback'}) text=right midwicked won t be the biggest six we ll see today 
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+12:43:00 | audio_commentary | INFO | Classification: event=SIX conf=0.80 source=keyword_fallback text=i reckon you d get a generous spread on six 
+12:43:00 | audio_commentary | INFO | Detected commentary event: DetectedEvent(event_type=<EventType.SIX: 'SIX'>, confidence=0.8, timestamp=240.0, source='audio_commentary', meta={'text': 'i reckon you d get a generous spread on six ', 'classifier_source': 'keyword_fallback'}) text=i reckon you d get a generous spread on six 
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+12:43:21 | audio_commentary | INFO | Classification: event=WICKET conf=0.50 source=keyword_fallback text=and they put out so far maybe that was one of the reasons why i wrote 
+12:43:21 | audio_commentary | INFO | Detected commentary event: DetectedEvent(event_type=<EventType.WICKET: 'WICKET'>, confidence=0.5, timestamp=270.0, source='audio_commentary', meta={'text': 'and they put out so far maybe that was one of the reasons why i wrote ', 'classifier_source': 'keyword_fallback'}) text=and they put out so far maybe that was one of the reasons why i wrote 
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+12:43:28 | audio_commentary | INFO | Classification: event=FOUR conf=0.78 source=keyword_fallback text=just five balls already hit three of them to the boundary 
+12:43:28 | audio_commentary | INFO | Detected commentary event: DetectedEvent(event_type=<EventType.FOUR: 'FOUR'>, confidence=0.78, timestamp=291.0, source='audio_commentary', meta={'text': 'just five balls already hit three of them to the boundary ', 'classifier_source': 'keyword_fallback'}) text=just five balls already hit three of them to the boundary 
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+12:43:35 | audio_commentary | INFO | Classification: event=FOUR conf=0.52 source=keyword_fallback text=but i m a huge tribute to united where i laugh please policeman only one half left i hit four at a t
+12:43:35 | audio_commentary | INFO | Detected commentary event: DetectedEvent(event_type=<EventType.FOUR: 'FOUR'>, confidence=0.52, timestamp=313.58, source='audio_commentary', meta={'text': 'but i m a huge tribute to united where i laugh please policeman only one half left i hit four at a time i go on thanks please ', 'classifier_source': 'keyword_fallback'}) text=but i m a huge tribute to united where i laugh please policeman only one half left i hit four at a time i go on thanks please 
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+12:43:44 | fusion | INFO | Emitted unified event: DetectedEvent(event_type=<EventType.FOUR: 'FOUR'>, confidence=0.95, timestamp=38.0, source='scoreboard', meta={'run_delta': 4, 'decision': {'rule': 'scoreboard_override', 'sources': ['scoreboard'], 'spike_support': False}})
+12:43:44 | fusion | INFO | Emitted unified event: DetectedEvent(event_type=<EventType.SIX: 'SIX'>, confidence=0.9500000000000001, timestamp=210.0, source='audio_commentary', meta={'text': 'just pumping away over midwake it for six ', 'classifier_source': 'keyword_fallback', 'decision': {'rule': 'multimodal_fusion', 'sources': ['audio_commentary'], 'agreeing_signals': 1, 'nearby_same_type': 3, 'spike_support': False}})
+12:43:44 | fusion | INFO | Dropped replay-like event: DetectedEvent(event_type=<EventType.SIX: 'SIX'>, confidence=0.9500000000000001, timestamp=234.0, source='audio_commentary', meta={'text': 'right midwicked won t be the biggest six we ll see today ', 'classifier_source': 'keyword_fallback', 'decision': {'rule': 'multimodal_fusion', 'sources': ['audio_commentary'], 'agreeing_signals': 1, 'nearby_same_type': 2, 'spike_support': False}})
+12:43:44 | fusion | INFO | Dropped replay-like event: DetectedEvent(event_type=<EventType.SIX: 'SIX'>, confidence=0.9500000000000001, timestamp=240.0, source='audio_commentary', meta={'text': 'i reckon you d get a generous spread on six ', 'classifier_source': 'keyword_fallback', 'decision': {'rule': 'multimodal_fusion', 'sources': ['audio_commentary'], 'agreeing_signals': 1, 'nearby_same_type': 2, 'spike_support': False}})
+12:43:44 | fusion | INFO | Emitted unified event: DetectedEvent(event_type=<EventType.FOUR: 'FOUR'>, confidence=0.95, timestamp=290.0, source='scoreboard', meta={'run_delta': 4, 'decision': {'rule': 'scoreboard_override', 'sources': ['scoreboard'], 'spike_support': False}})
+12:43:44 | main | INFO | Clip decision event=FOUR ts=38.00 conf=0.95 source=scoreboard evidence={'rule': 'scoreboard_override', 'sources': ['scoreboard'], 'spike_support': False}
+12:43:44 | highlight | INFO | Clip window event=FOUR ts=38.00 start=28.00 end=48.00
+12:43:48 | highlight | INFO | Created highlight clip: data/output/highlight_1.mp4
+12:43:48 | main | INFO | Saved highlight: HighlightClip(event_id=1, event_type=<EventType.FOUR: 'FOUR'>, timestamp=38.0, clip_path='data/output/highlight_1.mp4', caption='A classy FOUR races to the boundary!', confidence=0.95, decision_basis='{"rule": "scoreboard_override", "sources": ["scoreboard"], "spike_support": false}')
+12:43:48 | main | INFO | Clip decision event=SIX ts=210.00 conf=0.95 source=audio_commentary evidence={'rule': 'multimodal_fusion', 'sources': ['audio_commentary'], 'agreeing_signals': 1, 'nearby_same_type': 3, 'spike_support': False}
+12:43:48 | highlight | INFO | Clip window event=SIX ts=210.00 start=200.00 end=220.00
+12:43:53 | highlight | INFO | Created highlight clip: data/output/highlight_2.mp4
+12:43:53 | main | INFO | Saved highlight: HighlightClip(event_id=2, event_type=<EventType.SIX: 'SIX'>, timestamp=210.0, clip_path='data/output/highlight_2.mp4', caption='A brilliant SIX by the batsman!', confidence=0.9500000000000001, decision_basis='{"rule": "multimodal_fusion", "sources": ["audio_commentary"], "agreeing_signals": 1, "nearby_same_type": 3, "spike_support": false}')
+12:43:53 | main | INFO | Clip decision event=FOUR ts=290.00 conf=0.95 source=scoreboard evidence={'rule': 'scoreboard_override', 'sources': ['scoreboard'], 'spike_support': False}
+12:43:53 | highlight | INFO | Clip window event=FOUR ts=290.00 start=280.00 end=300.00
+12:43:59 | highlight | INFO | Created highlight clip: data/output/highlight_3.mp4
+12:43:59 | main | INFO | Saved highlight: HighlightClip(event_id=3, event_type=<EventType.FOUR: 'FOUR'>, timestamp=290.0, clip_path='data/output/highlight_3.mp4', caption='A classy FOUR races to the boundary!', confidence=0.95, decision_basis='{"rule": "scoreboard_override", "sources": ["scoreboard"], "spike_support": false}')
+12:43:59 | main | INFO | Pipeline complete. Generated 3 highlights

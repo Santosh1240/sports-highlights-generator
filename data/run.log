@@ -1,0 +1,560 @@
+12:20:16 | scoreboard | INFO | EasyOCR initialized (gpu=False)
+12:20:18 | llm_classifier | WARNING | No LLM_API_KEY set — using keyword fallback only
+12:20:18 | ingestion | INFO | Starting ingestion for video: assets/input/sample2.mp4
+12:20:20 | ingestion | INFO | Pushed frame ts=0.00 path=data/tmp/frames/frame_000001.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=1.00 path=data/tmp/frames/frame_000002.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=2.00 path=data/tmp/frames/frame_000003.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=3.00 path=data/tmp/frames/frame_000004.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=4.00 path=data/tmp/frames/frame_000005.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=5.00 path=data/tmp/frames/frame_000006.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=6.00 path=data/tmp/frames/frame_000007.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=7.00 path=data/tmp/frames/frame_000008.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=8.00 path=data/tmp/frames/frame_000009.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=9.00 path=data/tmp/frames/frame_000010.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=10.00 path=data/tmp/frames/frame_000011.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=11.00 path=data/tmp/frames/frame_000012.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=12.00 path=data/tmp/frames/frame_000013.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=13.00 path=data/tmp/frames/frame_000014.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=14.00 path=data/tmp/frames/frame_000015.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=15.00 path=data/tmp/frames/frame_000016.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=16.00 path=data/tmp/frames/frame_000017.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=17.00 path=data/tmp/frames/frame_000018.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=18.00 path=data/tmp/frames/frame_000019.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=19.00 path=data/tmp/frames/frame_000020.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=20.00 path=data/tmp/frames/frame_000021.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=21.00 path=data/tmp/frames/frame_000022.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=22.00 path=data/tmp/frames/frame_000023.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=23.00 path=data/tmp/frames/frame_000024.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=24.00 path=data/tmp/frames/frame_000025.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=25.00 path=data/tmp/frames/frame_000026.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=26.00 path=data/tmp/frames/frame_000027.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=27.00 path=data/tmp/frames/frame_000028.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=28.00 path=data/tmp/frames/frame_000029.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=29.00 path=data/tmp/frames/frame_000030.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=30.00 path=data/tmp/frames/frame_000031.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=31.00 path=data/tmp/frames/frame_000032.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=32.00 path=data/tmp/frames/frame_000033.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=33.00 path=data/tmp/frames/frame_000034.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=34.00 path=data/tmp/frames/frame_000035.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=35.00 path=data/tmp/frames/frame_000036.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=36.00 path=data/tmp/frames/frame_000037.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=37.00 path=data/tmp/frames/frame_000038.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=38.00 path=data/tmp/frames/frame_000039.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=39.00 path=data/tmp/frames/frame_000040.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=40.00 path=data/tmp/frames/frame_000041.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=41.00 path=data/tmp/frames/frame_000042.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=42.00 path=data/tmp/frames/frame_000043.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=43.00 path=data/tmp/frames/frame_000044.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=44.00 path=data/tmp/frames/frame_000045.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=45.00 path=data/tmp/frames/frame_000046.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=46.00 path=data/tmp/frames/frame_000047.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=47.00 path=data/tmp/frames/frame_000048.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=48.00 path=data/tmp/frames/frame_000049.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=49.00 path=data/tmp/frames/frame_000050.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=50.00 path=data/tmp/frames/frame_000051.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=51.00 path=data/tmp/frames/frame_000052.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=52.00 path=data/tmp/frames/frame_000053.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=53.00 path=data/tmp/frames/frame_000054.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=54.00 path=data/tmp/frames/frame_000055.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=55.00 path=data/tmp/frames/frame_000056.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=56.00 path=data/tmp/frames/frame_000057.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=57.00 path=data/tmp/frames/frame_000058.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=58.00 path=data/tmp/frames/frame_000059.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=59.00 path=data/tmp/frames/frame_000060.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=60.00 path=data/tmp/frames/frame_000061.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=61.00 path=data/tmp/frames/frame_000062.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=62.00 path=data/tmp/frames/frame_000063.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=63.00 path=data/tmp/frames/frame_000064.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=64.00 path=data/tmp/frames/frame_000065.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=65.00 path=data/tmp/frames/frame_000066.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=66.00 path=data/tmp/frames/frame_000067.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=67.00 path=data/tmp/frames/frame_000068.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=68.00 path=data/tmp/frames/frame_000069.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=69.00 path=data/tmp/frames/frame_000070.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=70.00 path=data/tmp/frames/frame_000071.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=71.00 path=data/tmp/frames/frame_000072.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=72.00 path=data/tmp/frames/frame_000073.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=73.00 path=data/tmp/frames/frame_000074.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=74.00 path=data/tmp/frames/frame_000075.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=75.00 path=data/tmp/frames/frame_000076.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=76.00 path=data/tmp/frames/frame_000077.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=77.00 path=data/tmp/frames/frame_000078.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=78.00 path=data/tmp/frames/frame_000079.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=79.00 path=data/tmp/frames/frame_000080.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=80.00 path=data/tmp/frames/frame_000081.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=81.00 path=data/tmp/frames/frame_000082.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=82.00 path=data/tmp/frames/frame_000083.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=83.00 path=data/tmp/frames/frame_000084.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=84.00 path=data/tmp/frames/frame_000085.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=85.00 path=data/tmp/frames/frame_000086.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=86.00 path=data/tmp/frames/frame_000087.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=87.00 path=data/tmp/frames/frame_000088.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=88.00 path=data/tmp/frames/frame_000089.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=89.00 path=data/tmp/frames/frame_000090.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=90.00 path=data/tmp/frames/frame_000091.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=91.00 path=data/tmp/frames/frame_000092.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=92.00 path=data/tmp/frames/frame_000093.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=93.00 path=data/tmp/frames/frame_000094.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=94.00 path=data/tmp/frames/frame_000095.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=95.00 path=data/tmp/frames/frame_000096.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=96.00 path=data/tmp/frames/frame_000097.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=97.00 path=data/tmp/frames/frame_000098.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=98.00 path=data/tmp/frames/frame_000099.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=99.00 path=data/tmp/frames/frame_000100.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=100.00 path=data/tmp/frames/frame_000101.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=101.00 path=data/tmp/frames/frame_000102.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=102.00 path=data/tmp/frames/frame_000103.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=103.00 path=data/tmp/frames/frame_000104.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=104.00 path=data/tmp/frames/frame_000105.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=105.00 path=data/tmp/frames/frame_000106.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=106.00 path=data/tmp/frames/frame_000107.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=107.00 path=data/tmp/frames/frame_000108.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=108.00 path=data/tmp/frames/frame_000109.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=109.00 path=data/tmp/frames/frame_000110.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=110.00 path=data/tmp/frames/frame_000111.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=111.00 path=data/tmp/frames/frame_000112.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=112.00 path=data/tmp/frames/frame_000113.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=113.00 path=data/tmp/frames/frame_000114.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=114.00 path=data/tmp/frames/frame_000115.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=115.00 path=data/tmp/frames/frame_000116.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=116.00 path=data/tmp/frames/frame_000117.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=117.00 path=data/tmp/frames/frame_000118.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=118.00 path=data/tmp/frames/frame_000119.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=119.00 path=data/tmp/frames/frame_000120.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=120.00 path=data/tmp/frames/frame_000121.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=121.00 path=data/tmp/frames/frame_000122.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=122.00 path=data/tmp/frames/frame_000123.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=123.00 path=data/tmp/frames/frame_000124.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=124.00 path=data/tmp/frames/frame_000125.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=125.00 path=data/tmp/frames/frame_000126.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=126.00 path=data/tmp/frames/frame_000127.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=127.00 path=data/tmp/frames/frame_000128.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=128.00 path=data/tmp/frames/frame_000129.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=129.00 path=data/tmp/frames/frame_000130.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=130.00 path=data/tmp/frames/frame_000131.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=131.00 path=data/tmp/frames/frame_000132.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=132.00 path=data/tmp/frames/frame_000133.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=133.00 path=data/tmp/frames/frame_000134.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=134.00 path=data/tmp/frames/frame_000135.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=135.00 path=data/tmp/frames/frame_000136.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=136.00 path=data/tmp/frames/frame_000137.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=137.00 path=data/tmp/frames/frame_000138.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=138.00 path=data/tmp/frames/frame_000139.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=139.00 path=data/tmp/frames/frame_000140.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=140.00 path=data/tmp/frames/frame_000141.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=141.00 path=data/tmp/frames/frame_000142.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=142.00 path=data/tmp/frames/frame_000143.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=143.00 path=data/tmp/frames/frame_000144.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=144.00 path=data/tmp/frames/frame_000145.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=145.00 path=data/tmp/frames/frame_000146.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=146.00 path=data/tmp/frames/frame_000147.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=147.00 path=data/tmp/frames/frame_000148.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=148.00 path=data/tmp/frames/frame_000149.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=149.00 path=data/tmp/frames/frame_000150.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=150.00 path=data/tmp/frames/frame_000151.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=151.00 path=data/tmp/frames/frame_000152.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=152.00 path=data/tmp/frames/frame_000153.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=153.00 path=data/tmp/frames/frame_000154.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=154.00 path=data/tmp/frames/frame_000155.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=155.00 path=data/tmp/frames/frame_000156.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=156.00 path=data/tmp/frames/frame_000157.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=157.00 path=data/tmp/frames/frame_000158.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=158.00 path=data/tmp/frames/frame_000159.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=159.00 path=data/tmp/frames/frame_000160.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=160.00 path=data/tmp/frames/frame_000161.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=161.00 path=data/tmp/frames/frame_000162.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=162.00 path=data/tmp/frames/frame_000163.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=163.00 path=data/tmp/frames/frame_000164.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=164.00 path=data/tmp/frames/frame_000165.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=165.00 path=data/tmp/frames/frame_000166.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=166.00 path=data/tmp/frames/frame_000167.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=167.00 path=data/tmp/frames/frame_000168.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=168.00 path=data/tmp/frames/frame_000169.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=169.00 path=data/tmp/frames/frame_000170.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=170.00 path=data/tmp/frames/frame_000171.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=171.00 path=data/tmp/frames/frame_000172.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=172.00 path=data/tmp/frames/frame_000173.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=173.00 path=data/tmp/frames/frame_000174.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=174.00 path=data/tmp/frames/frame_000175.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=175.00 path=data/tmp/frames/frame_000176.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=176.00 path=data/tmp/frames/frame_000177.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=177.00 path=data/tmp/frames/frame_000178.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=178.00 path=data/tmp/frames/frame_000179.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=179.00 path=data/tmp/frames/frame_000180.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=180.00 path=data/tmp/frames/frame_000181.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=181.00 path=data/tmp/frames/frame_000182.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=182.00 path=data/tmp/frames/frame_000183.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=183.00 path=data/tmp/frames/frame_000184.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=184.00 path=data/tmp/frames/frame_000185.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=185.00 path=data/tmp/frames/frame_000186.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=186.00 path=data/tmp/frames/frame_000187.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=187.00 path=data/tmp/frames/frame_000188.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=188.00 path=data/tmp/frames/frame_000189.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=189.00 path=data/tmp/frames/frame_000190.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=190.00 path=data/tmp/frames/frame_000191.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=191.00 path=data/tmp/frames/frame_000192.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=192.00 path=data/tmp/frames/frame_000193.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=193.00 path=data/tmp/frames/frame_000194.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=194.00 path=data/tmp/frames/frame_000195.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=195.00 path=data/tmp/frames/frame_000196.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=196.00 path=data/tmp/frames/frame_000197.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=197.00 path=data/tmp/frames/frame_000198.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=198.00 path=data/tmp/frames/frame_000199.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=199.00 path=data/tmp/frames/frame_000200.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=200.00 path=data/tmp/frames/frame_000201.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=201.00 path=data/tmp/frames/frame_000202.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=202.00 path=data/tmp/frames/frame_000203.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=203.00 path=data/tmp/frames/frame_000204.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=204.00 path=data/tmp/frames/frame_000205.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=205.00 path=data/tmp/frames/frame_000206.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=206.00 path=data/tmp/frames/frame_000207.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=207.00 path=data/tmp/frames/frame_000208.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=208.00 path=data/tmp/frames/frame_000209.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=209.00 path=data/tmp/frames/frame_000210.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=210.00 path=data/tmp/frames/frame_000211.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=211.00 path=data/tmp/frames/frame_000212.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=212.00 path=data/tmp/frames/frame_000213.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=213.00 path=data/tmp/frames/frame_000214.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=214.00 path=data/tmp/frames/frame_000215.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=215.00 path=data/tmp/frames/frame_000216.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=216.00 path=data/tmp/frames/frame_000217.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=217.00 path=data/tmp/frames/frame_000218.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=218.00 path=data/tmp/frames/frame_000219.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=219.00 path=data/tmp/frames/frame_000220.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=220.00 path=data/tmp/frames/frame_000221.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=221.00 path=data/tmp/frames/frame_000222.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=222.00 path=data/tmp/frames/frame_000223.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=223.00 path=data/tmp/frames/frame_000224.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=224.00 path=data/tmp/frames/frame_000225.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=225.00 path=data/tmp/frames/frame_000226.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=226.00 path=data/tmp/frames/frame_000227.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=227.00 path=data/tmp/frames/frame_000228.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=228.00 path=data/tmp/frames/frame_000229.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=229.00 path=data/tmp/frames/frame_000230.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=230.00 path=data/tmp/frames/frame_000231.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=231.00 path=data/tmp/frames/frame_000232.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=232.00 path=data/tmp/frames/frame_000233.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=233.00 path=data/tmp/frames/frame_000234.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=234.00 path=data/tmp/frames/frame_000235.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=235.00 path=data/tmp/frames/frame_000236.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=236.00 path=data/tmp/frames/frame_000237.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=237.00 path=data/tmp/frames/frame_000238.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=238.00 path=data/tmp/frames/frame_000239.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=239.00 path=data/tmp/frames/frame_000240.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=240.00 path=data/tmp/frames/frame_000241.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=241.00 path=data/tmp/frames/frame_000242.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=242.00 path=data/tmp/frames/frame_000243.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=243.00 path=data/tmp/frames/frame_000244.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=244.00 path=data/tmp/frames/frame_000245.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=245.00 path=data/tmp/frames/frame_000246.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=246.00 path=data/tmp/frames/frame_000247.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=247.00 path=data/tmp/frames/frame_000248.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=248.00 path=data/tmp/frames/frame_000249.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=249.00 path=data/tmp/frames/frame_000250.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=250.00 path=data/tmp/frames/frame_000251.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=251.00 path=data/tmp/frames/frame_000252.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=252.00 path=data/tmp/frames/frame_000253.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=253.00 path=data/tmp/frames/frame_000254.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=254.00 path=data/tmp/frames/frame_000255.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=255.00 path=data/tmp/frames/frame_000256.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=256.00 path=data/tmp/frames/frame_000257.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=257.00 path=data/tmp/frames/frame_000258.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=258.00 path=data/tmp/frames/frame_000259.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=259.00 path=data/tmp/frames/frame_000260.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=260.00 path=data/tmp/frames/frame_000261.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=261.00 path=data/tmp/frames/frame_000262.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=262.00 path=data/tmp/frames/frame_000263.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=263.00 path=data/tmp/frames/frame_000264.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=264.00 path=data/tmp/frames/frame_000265.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=265.00 path=data/tmp/frames/frame_000266.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=266.00 path=data/tmp/frames/frame_000267.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=267.00 path=data/tmp/frames/frame_000268.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=268.00 path=data/tmp/frames/frame_000269.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=269.00 path=data/tmp/frames/frame_000270.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=270.00 path=data/tmp/frames/frame_000271.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=271.00 path=data/tmp/frames/frame_000272.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=272.00 path=data/tmp/frames/frame_000273.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=273.00 path=data/tmp/frames/frame_000274.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=274.00 path=data/tmp/frames/frame_000275.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=275.00 path=data/tmp/frames/frame_000276.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=276.00 path=data/tmp/frames/frame_000277.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=277.00 path=data/tmp/frames/frame_000278.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=278.00 path=data/tmp/frames/frame_000279.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=279.00 path=data/tmp/frames/frame_000280.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=280.00 path=data/tmp/frames/frame_000281.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=281.00 path=data/tmp/frames/frame_000282.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=282.00 path=data/tmp/frames/frame_000283.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=283.00 path=data/tmp/frames/frame_000284.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=284.00 path=data/tmp/frames/frame_000285.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=285.00 path=data/tmp/frames/frame_000286.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=286.00 path=data/tmp/frames/frame_000287.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=287.00 path=data/tmp/frames/frame_000288.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=288.00 path=data/tmp/frames/frame_000289.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=289.00 path=data/tmp/frames/frame_000290.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=290.00 path=data/tmp/frames/frame_000291.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=291.00 path=data/tmp/frames/frame_000292.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=292.00 path=data/tmp/frames/frame_000293.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=293.00 path=data/tmp/frames/frame_000294.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=294.00 path=data/tmp/frames/frame_000295.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=295.00 path=data/tmp/frames/frame_000296.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=296.00 path=data/tmp/frames/frame_000297.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=297.00 path=data/tmp/frames/frame_000298.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=298.00 path=data/tmp/frames/frame_000299.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=299.00 path=data/tmp/frames/frame_000300.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=300.00 path=data/tmp/frames/frame_000301.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=301.00 path=data/tmp/frames/frame_000302.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=302.00 path=data/tmp/frames/frame_000303.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=303.00 path=data/tmp/frames/frame_000304.jpg
+12:20:20 | ingestion | INFO | Pushed frame ts=304.00 path=data/tmp/frames/frame_000305.jpg
+12:20:21 | ingestion | INFO | Pushed audio ts=0.00 path=data/tmp/audio/chunk_000000.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=3.00 path=data/tmp/audio/chunk_000001.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=6.00 path=data/tmp/audio/chunk_000002.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=9.00 path=data/tmp/audio/chunk_000003.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=12.00 path=data/tmp/audio/chunk_000004.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=15.00 path=data/tmp/audio/chunk_000005.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=18.00 path=data/tmp/audio/chunk_000006.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=21.00 path=data/tmp/audio/chunk_000007.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=24.00 path=data/tmp/audio/chunk_000008.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=27.00 path=data/tmp/audio/chunk_000009.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=30.00 path=data/tmp/audio/chunk_000010.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=33.00 path=data/tmp/audio/chunk_000011.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=36.00 path=data/tmp/audio/chunk_000012.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=39.00 path=data/tmp/audio/chunk_000013.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=42.00 path=data/tmp/audio/chunk_000014.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=45.00 path=data/tmp/audio/chunk_000015.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=48.00 path=data/tmp/audio/chunk_000016.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=51.00 path=data/tmp/audio/chunk_000017.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=54.00 path=data/tmp/audio/chunk_000018.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=57.00 path=data/tmp/audio/chunk_000019.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=60.00 path=data/tmp/audio/chunk_000020.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=63.00 path=data/tmp/audio/chunk_000021.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=66.00 path=data/tmp/audio/chunk_000022.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=69.00 path=data/tmp/audio/chunk_000023.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=72.00 path=data/tmp/audio/chunk_000024.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=75.00 path=data/tmp/audio/chunk_000025.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=78.00 path=data/tmp/audio/chunk_000026.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=81.00 path=data/tmp/audio/chunk_000027.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=84.00 path=data/tmp/audio/chunk_000028.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=87.00 path=data/tmp/audio/chunk_000029.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=90.00 path=data/tmp/audio/chunk_000030.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=93.00 path=data/tmp/audio/chunk_000031.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=96.00 path=data/tmp/audio/chunk_000032.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=99.00 path=data/tmp/audio/chunk_000033.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=102.00 path=data/tmp/audio/chunk_000034.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=105.00 path=data/tmp/audio/chunk_000035.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=108.00 path=data/tmp/audio/chunk_000036.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=111.00 path=data/tmp/audio/chunk_000037.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=114.00 path=data/tmp/audio/chunk_000038.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=117.00 path=data/tmp/audio/chunk_000039.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=120.00 path=data/tmp/audio/chunk_000040.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=123.00 path=data/tmp/audio/chunk_000041.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=126.00 path=data/tmp/audio/chunk_000042.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=129.00 path=data/tmp/audio/chunk_000043.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=132.00 path=data/tmp/audio/chunk_000044.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=135.00 path=data/tmp/audio/chunk_000045.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=138.00 path=data/tmp/audio/chunk_000046.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=141.00 path=data/tmp/audio/chunk_000047.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=144.00 path=data/tmp/audio/chunk_000048.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=147.00 path=data/tmp/audio/chunk_000049.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=150.00 path=data/tmp/audio/chunk_000050.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=153.00 path=data/tmp/audio/chunk_000051.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=156.00 path=data/tmp/audio/chunk_000052.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=159.00 path=data/tmp/audio/chunk_000053.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=162.00 path=data/tmp/audio/chunk_000054.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=165.00 path=data/tmp/audio/chunk_000055.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=168.00 path=data/tmp/audio/chunk_000056.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=171.00 path=data/tmp/audio/chunk_000057.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=174.00 path=data/tmp/audio/chunk_000058.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=177.00 path=data/tmp/audio/chunk_000059.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=180.00 path=data/tmp/audio/chunk_000060.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=183.00 path=data/tmp/audio/chunk_000061.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=186.00 path=data/tmp/audio/chunk_000062.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=189.00 path=data/tmp/audio/chunk_000063.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=192.00 path=data/tmp/audio/chunk_000064.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=195.00 path=data/tmp/audio/chunk_000065.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=198.00 path=data/tmp/audio/chunk_000066.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=201.00 path=data/tmp/audio/chunk_000067.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=204.00 path=data/tmp/audio/chunk_000068.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=207.00 path=data/tmp/audio/chunk_000069.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=210.00 path=data/tmp/audio/chunk_000070.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=213.00 path=data/tmp/audio/chunk_000071.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=216.00 path=data/tmp/audio/chunk_000072.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=219.00 path=data/tmp/audio/chunk_000073.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=222.00 path=data/tmp/audio/chunk_000074.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=225.00 path=data/tmp/audio/chunk_000075.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=228.00 path=data/tmp/audio/chunk_000076.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=231.00 path=data/tmp/audio/chunk_000077.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=234.00 path=data/tmp/audio/chunk_000078.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=237.00 path=data/tmp/audio/chunk_000079.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=240.00 path=data/tmp/audio/chunk_000080.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=243.00 path=data/tmp/audio/chunk_000081.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=246.00 path=data/tmp/audio/chunk_000082.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=249.00 path=data/tmp/audio/chunk_000083.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=252.00 path=data/tmp/audio/chunk_000084.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=255.00 path=data/tmp/audio/chunk_000085.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=258.00 path=data/tmp/audio/chunk_000086.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=261.00 path=data/tmp/audio/chunk_000087.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=264.00 path=data/tmp/audio/chunk_000088.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=267.00 path=data/tmp/audio/chunk_000089.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=270.00 path=data/tmp/audio/chunk_000090.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=273.00 path=data/tmp/audio/chunk_000091.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=276.00 path=data/tmp/audio/chunk_000092.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=279.00 path=data/tmp/audio/chunk_000093.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=282.00 path=data/tmp/audio/chunk_000094.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=285.00 path=data/tmp/audio/chunk_000095.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=288.00 path=data/tmp/audio/chunk_000096.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=291.00 path=data/tmp/audio/chunk_000097.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=294.00 path=data/tmp/audio/chunk_000098.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=297.00 path=data/tmp/audio/chunk_000099.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=300.00 path=data/tmp/audio/chunk_000100.wav
+12:20:21 | ingestion | INFO | Pushed audio ts=303.00 path=data/tmp/audio/chunk_000101.wav
+12:20:21 | ingestion | INFO | Ingestion finished
+/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/torch/utils/data/dataloader.py:752: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+  super().__init__(loader)
+12:20:21 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 score=(2, 0)
+12:20:21 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 420 score=(2, 0)
+12:20:22 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 1 41/26 score=(2, 0)
+12:20:22 | scoreboard | INFO | Score found in region=user_config variant=clahe text=136 2-0 -20 score=(2, 0)
+12:20:22 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 2-0 42 score=(2, 0)
+12:20:23 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 2-0 422 score=(2, 0)
+12:20:23 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 32 score=(2, 0)
+12:20:23 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 9 1/2 score=(2, 0)
+12:20:23 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 42 score=(2, 0)
+12:20:24 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 2-0 172 score=(2, 0)
+12:20:24 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 1//20 score=(2, 0)
+12:20:24 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 72 score=(2, 0)
+12:20:25 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 1/22 score=(2, 0)
+12:20:25 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 727 score=(2, 0)
+12:20:25 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 77 score=(2, 0)
+12:20:26 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 1/2 score=(2, 0)
+12:20:26 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 1/2 score=(2, 0)
+12:20:26 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 22 score=(2, 0)
+12:20:26 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 22 score=(2, 0)
+12:20:27 | scoreboard | INFO | Score found in region=user_config variant=clahe text=86 2-0 /27 score=(2, 0)
+12:20:27 | scoreboard | INFO | Score found in region=user_config variant=clahe text=86 2-0 /27 score=(2, 0)
+12:20:28 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 727 score=(2, 0)
+12:20:28 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 727 score=(2, 0)
+12:20:28 | scoreboard | INFO | Score found in region=user_config variant=clahe text=86 2-0 6 422 score=(2, 0)
+12:20:29 | scoreboard | INFO | Score found in region=user_config variant=clahe text=86 2-0 327 score=(2, 0)
+12:20:29 | scoreboard | INFO | Score found in region=user_config variant=clahe text=06 2-0 score=(2, 0)
+12:20:29 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 2-0 2 12 score=(2, 0)
+12:20:29 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 22 score=(2, 0)
+12:20:30 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 2-0 32 score=(2, 0)
+12:20:30 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 32 score=(2, 0)
+12:20:30 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 2-0 91/20 score=(2, 0)
+12:20:31 | scoreboard | INFO | Score found in region=user_config variant=clahe text=116 2-0 420 score=(2, 0)
+12:20:31 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 2-0 620 score=(2, 0)
+12:20:31 | scoreboard | INFO | Score found in region=user_config variant=clahe text=86 2-0 -22 score=(2, 0)
+12:20:32 | scoreboard | INFO | Score found in region=user_config variant=clahe text=136 2-0 427 score=(2, 0)
+12:20:32 | scoreboard | INFO | Score found in region=user_config variant=clahe text=56 2-0 -27 score=(2, 0)
+12:20:32 | scoreboard | INFO | Score found in region=user_config variant=clahe text=36 2-0 score=(2, 0)
+12:20:33 | scoreboard | INFO | Score found in region=user_config variant=clahe text=23 136 6-0 score=(6, 0)
+12:20:33 | scoreboard | INFO | Score found in region=user_config variant=clahe text=23 136 6-0 score=(6, 0)
+12:20:33 | scoreboard | INFO | Detected scoreboard event: DetectedEvent(event_type=<EventType.FOUR: 'FOUR'>, confidence=0.95, timestamp=38.0, source='scoreboard', meta={'run_delta': 4})
+12:20:33 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 6-0 score=(6, 0)
+12:20:34 | scoreboard | INFO | Score found in region=user_config variant=clahe text=16 6-0 score=(6, 0)
+12:20:34 | scoreboard | INFO | Score found in region=user_config variant=clahe text=116 6-0 score=(6, 0)
+12:20:34 | scoreboard | INFO | Score found in region=user_config variant=clahe text=6 6-0 9 /20 score=(6, 0)
+--- Logging error ---
+Traceback (most recent call last):
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/main.py", line 79, in <module>
+    run_pipeline(
+    ~~~~~~~~~~~~^
+        args.input,
+        ^^^^^^^^^^^
+        debug_scoreboard=args.debug_scoreboard,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        scoreboard_debug_every=args.scoreboard_debug_every,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/main.py", line 38, in run_pipeline
+    scoreboard.run()
+    ~~~~~~~~~~~~~~^^
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/scoreboard/service.py", line 103, in run
+    state, raw_text = self._extract_score_state(
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        frame.frame_path,
+        ^^^^^^^^^^^^^^^^^
+        frame.timestamp,
+        ^^^^^^^^^^^^^^^^
+        should_debug=(self.debug_scoreboard and frame_count % self.debug_every_n_frames == 0),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/scoreboard/service.py", line 342, in _extract_score_state
+    text = self._run_ocr(processed_img)
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/scoreboard/service.py", line 261, in _run_ocr
+    return self._run_easyocr(processed_img)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/scoreboard/service.py", line 269, in _run_easyocr
+    results = self._ocr_reader.readtext(
+        img,
+    ...<2 lines>...
+        paragraph=False,
+    )
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/easyocr/easyocr.py", line 456, in readtext
+    horizontal_list, free_list = self.detect(img,
+                                 ~~~~~~~~~~~^^^^^
+                                             min_size = min_size, text_threshold = text_threshold,\
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+                                             bbox_min_size = bbox_min_size, max_candidates = max_candidates
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                             )
+                                             ^
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/easyocr/easyocr.py", line 321, in detect
+    text_box_list = self.get_textbox(self.detector,
+                                img,
+    ...<11 lines>...
+                                max_candidates = max_candidates,
+                                )
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/easyocr/detection.py", line 95, in get_textbox
+    bboxes_list, polys_list = test_net(canvas_size, mag_ratio, detector,
+                              ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                       image, text_threshold,
+                                       ^^^^^^^^^^^^^^^^^^^^^^
+                                       link_threshold, low_text, poly,
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                       device, estimate_num_chars)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/easyocr/detection.py", line 46, in test_net
+    y, feature = net(x)
+                 ~~~^^^
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/easyocr/craft.py", line 60, in forward
+    sources = self.basenet(x)
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/easyocr/model/modules.py", line 68, in forward
+    h = self.slice1(X)
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/torch/nn/modules/container.py", line 253, in forward
+    input = module(input)
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/torch/nn/modules/conv.py", line 565, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/santoshindulkar/Documents/sports-highlights-generator/.venv/lib/python3.13/site-packages/torch/nn/modules/conv.py", line 560, in _conv_forward
+    return F.conv2d(
+           ~~~~~~~~^
+        input, weight, bias, self.stride, self.padding, self.dilation, self.groups
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+KeyboardInterrupt

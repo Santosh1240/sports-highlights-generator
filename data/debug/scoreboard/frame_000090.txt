@@ -1,0 +1,6 @@
+timestamp=89.00
+ocr_engine=easyocr
+region=(user_config x=0,y=300,w=180,h=60)
+locked_region=CropRegion(x=0, y=300, w=180, h=60, label='user_config')
+ocr_text:
+36 6-0 42425

@@ -1,0 +1,6 @@
+timestamp=59.00
+ocr_engine=easyocr
+region=(bottom_center x=160,y=270,w=320,h=90)
+locked_region=CropRegion(x=160, y=270, w=320, h=90, label='bottom_center')
+ocr_text:
+87-3 3-

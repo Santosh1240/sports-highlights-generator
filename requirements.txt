@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+numpy
+librosa
+opencv-python
+pytesseract
+ffmpeg-python
+openai-whisper
+easyocr
+google-genai

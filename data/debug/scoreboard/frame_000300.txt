@@ -1,0 +1,6 @@
+timestamp=299.00
+ocr_engine=easyocr
+region=(bottom_left_narrow x=0,y=295,w=160,h=65)
+locked_region=CropRegion(x=0, y=300, w=180, h=60, label='user_config')
+ocr_text:
+5
